@@ -1,46 +1,41 @@
-📒 Address Book
+# 📒 Address Book
 
-1. Project Title
+## 1. Project Title
+**Address Book – Contact Management System in C**
 
-Address Book – Contact Management System in C
-
-2. Project Overview
-
+## 2. Project Overview
 A menu-driven console application that stores and manages up to 100 contacts (name, phone number, email). Every entry is validated before it is accepted, and contacts are saved to a CSV file so they are loaded again the next time the program starts.
 
-3. Features
+## 3. Features
+- Create a contact with input validation
+  - Name must not start with a digit
+  - Phone must be exactly 10 digits, start with 6–9, and be unique
+  - Email must have a valid `user@domain.com` format and be unique
+  - Limited retry attempts for invalid input
+- Search a contact by name, phone or email
+- Edit an existing contact (with uniqueness checks)
+- Delete a contact with a Y/N confirmation
+- List all contacts sorted by name, phone or email
+- Persistent storage in `contacts.csv` (auto-load on start, save on exit)
 
-• Create a contact with input validation
-  ◦ Name must not start with a digit
-  ◦ Phone must be exactly 10 digits, start with 6–9, and be unique
-  ◦ Email must have a valid user@domain.com format and be unique
-  ◦ Limited retry attempts for invalid input
-• Search a contact by name, phone or email
-• Edit an existing contact (with uniqueness checks)
-• Delete a contact with a Y/N confirmation
-• List all contacts sorted by name, phone or email
-• Persistent storage in contacts.csv (auto-load on start, save on exit)
+## 4. Technologies Used
+- C programming language
+- GCC compiler
+- Linux / Unix terminal
+- CSV file for storage
 
-4. Technologies Used
+## 5. Concepts Used
+- Structures and arrays of structures
+- Functions and modular programming (multiple `.c` / `.h` files)
+- String handling (`strcmp`, `strcpy`, `strchr`, `strlen`)
+- Character classification (`isdigit`, `isalpha`)
+- Input validation
+- Bubble sort
+- File handling (`fopen`, `fprintf`, `fscanf`)
+- Switch-case menu handling
 
-• C programming language
-• GCC compiler
-• Linux / Unix terminal
-• CSV file for storage
-
-5. Concepts Used
-
-• Structures and arrays of structures
-• Functions and modular programming (multiple .c / .h files)
-• String handling (strcmp, strcpy, strchr, strlen)
-• Character classification (isdigit, isalpha)
-• Input validation
-• Bubble sort
-• File handling (fopen, fprintf, fscanf)
-• Switch-case menu handling
-
-6. Project Structure
-
+## 6. Project Structure
+```
 AddressBook/
 ├── main.c        # Menu and program flow
 ├── contact.c     # Create, search, edit, delete, list + validations
@@ -48,14 +43,16 @@ AddressBook/
 ├── file.c        # Save / load contacts to CSV
 ├── file.h
 └── contacts.csv  # Stored contacts
+```
 
-7. Compilation Instructions
-
+## 7. Compilation Instructions
+```bash
 gcc *.c -o a.out
 ./a.out
+```
 
-8. Sample Output
-
+## 8. Sample Output
+```
 Contacts loaded successfully
 
 Address Book Menu:
@@ -91,3 +88,4 @@ Index No Name        Phone        Email
 Enter your choice: 6
 Contacts saved successfully.
 Exiting...
+```
